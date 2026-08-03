@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autonomous AI Research Scientist</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Autonomous AI Research Scientist</h1>
+    <div id="auth-bar">
+      <input id="email" type="email" placeholder="email">
+      <input id="password" type="password" placeholder="password">
+      <button id="login-btn">Log in</button>
+      <span id="auth-status">not logged in</span>
+    </div>
+  </header>
+
+  <main>
+    <section id="create-project">
+      <h2>New research project</h2>
+      <input id="topic" type="text" placeholder="Research topic">
+      <textarea id="description" placeholder="Optional description"></textarea>
+      <button id="create-project-btn">Create project</button>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div id="project-list">Log in to load projects.</div>
+    </section>
+
+    <section id="project-detail" class="hidden">
+      <h2 id="project-detail-title"></h2>
+      <div class="pipeline">
+        <button data-step="plan">1. Plan</button>
+        <button data-step="search">2. Search papers</button>
+        <button data-step="download">3. Download PDFs</button>
+        <button data-step="gaps">4. Detect gaps</button>
+      </div>
+      <pre id="project-detail-output">Select a step above.</pre>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
